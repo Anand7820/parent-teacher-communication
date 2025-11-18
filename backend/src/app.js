@@ -6,6 +6,7 @@ import attendanceRoutes from './routes/attendanceRoutes.js';
 import marksRoutes from './routes/marksRoutes.js';
 import noticeRoutes from './routes/noticeRoutes.js';
 import messageRoutes from './routes/messageRoutes.js';
+import studentRoutes from './routes/studentRoutes.js';
 
 dotenv.config();
 
@@ -26,6 +27,7 @@ app.use('/api', attendanceRoutes);
 app.use('/api', marksRoutes);
 app.use('/api', noticeRoutes);
 app.use('/api', messageRoutes);
+app.use('/api', studentRoutes);
 
 // Global error handler
 app.use((err, _req, res, _next) => {
